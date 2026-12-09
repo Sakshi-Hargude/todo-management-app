@@ -18,5 +18,5 @@ app.use((error, _req, res, _next) => {
   res.status(500).json({ error: "Server error. Check that MySQL is running and the backend .env settings are correct." });
 });
 
-const port = Number(process.env.PORT || 5000);
+const port = Number(process.env.PORT || 5010);
 app.listen(port, () => console.log(`Todo API listening at http://localhost:${port}`));
